@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokédex · ¿Cuál es tu Pokémon favorito?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-layout">
+
+    <!-- Panel lateral: historial de búsquedas -->
+    <aside class="history-panel">
+      <div class="history-panel__header">
+        <span class="history-panel__dot"></span>
+        <h2>SEARCH LOG</h2>
+      </div>
+      <ul id="history-list" class="history-list">
+        <li class="history-empty">Aún no hay búsquedas.</li>
+      </ul>
+    </aside>
+
+  <main class="device">
+    <!-- Carcasa superior con "lentes" tipo Pokédex -->
+    <header class="device__top">
+      <div class="lens lens--main"></div>
+      <div class="lens lens--small lens--red"></div>
+      <div class="lens lens--small lens--yellow"></div>
+      <div class="lens lens--small lens--green"></div>
+      <h1 class="device__title">POKÉDEX</h1>
+    </header>
+
+    <!-- Pantalla principal -->
+    <section class="screen">
+      <div class="screen__scanlines" aria-hidden="true"></div>
+
+      <form id="search-form" class="search" autocomplete="off">
+        <label for="search-input" class="search__label">¿Cuál es tu Pokémon favorito?</label>
+        <div class="search__row">
+          <input
+            id="search-input"
+            type="text"
+            placeholder="ej. pikachu, charizard, mewtwo..."
+            aria-label="Nombre del Pokémon"
+          >
+          <button type="submit" class="search__btn">BUSCAR</button>
+        </div>
+      </form>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+
+      <div id="card-container" class="card-container"></div>
+    </section>
+
+    <footer class="device__bottom">
+      <span class="device__foot-label">DATA TERMINAL v1.0</span>
+    </footer>
+  </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
